@@ -1,0 +1,1 @@
+select books.*, title as Indian_Books from books where author_id in (select author_id from authors where country = 'India');
